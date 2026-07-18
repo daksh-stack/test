@@ -1,0 +1,72 @@
+# Problem Statement
+
+# Create a program that calculates a customer's restaurant bill.
+
+# The program should:
+
+# Ask the customer for their name.
+# Ask how many pizzas they ordered.
+# Ask how many burgers they ordered.
+# Ask how many cold drinks they ordered.
+# Calculate the total bill.
+# Ask if the customer has a membership.
+# Apply discounts:
+# Bill greater than ₹50 and member → 20% discount.
+# Bill greater than ₹60  → 35% discount.
+# Bill between ₹90 and ₹100 → 50% discount.
+# Otherwise no discount.
+# Add 5% GST.
+
+# If final bill exceeds ₹1500, print
+
+# Free Dessert!
+
+name = input("enter the name :")
+
+print("customer : ", name)
+
+pizza = int(input("enter the no. of pizzas :"))
+burger = int(input("enter the no. of burger :"))
+cold_drink = int(input("enter the no. of cold drinks :"))
+
+pizza_price = 5
+burger_price = 7
+cold_drink_price = 2
+
+total_bill = ((pizza_price*pizza)+(burger_price*burger)+(cold_drink_price*cold_drink))
+
+# ask the memberships
+membership = input("Do you have a membership ? (y/n) : ")
+
+print("coustomer ordered pizzas :", pizza)
+print("coustomer ordered burgers :", burger)
+print("coustomer ordered cold drinks :", cold_drink)
+
+print("total bill is : ", total_bill)
+
+if membership == "y":
+    
+    if(total_bill > 50 and total_bill < 60):
+        print("you got a 20% discount !!")
+    
+    elif(total_bill > 60 and total_bill < 90):
+        print("you got 35 % discount !!")
+    
+    elif(total_bill > 90 and total_bill<100):
+        print("you got 50%")
+    
+    elif(total_bill > 100):
+        print("75% discount for u and a crown membership !!")
+    
+    else:
+        print("no discount !!")
+        
+    
+else:
+    print("you are not a member , so no discounts !!")
+    
+
+
+
+
+
